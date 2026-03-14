@@ -105,4 +105,4 @@ Der gesamte Code — Chatbot-Logik, API-Server, Dockerfile und diese README — 
 
 ## Lizenz
 
-Frei verwendbar. Kinski hätte gesagt: *"Macht damit was ihr wollt! Ihr werdet es sowieso RUINIEREN!"*
+[MIT](LICENSE) — Kinski hätte gesagt: *"Macht damit was ihr wollt! Ihr werdet es sowieso RUINIEREN!"*
